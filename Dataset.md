@@ -1,0 +1,3 @@
+# Animal Sound Dataset
+
+The [Animal Sound dataset](https://doi.org/10.15468/0bpalr) is a huge dataset which contains a lot of occurrences (34,000+) about many animals, with a lot of columns, like scientific name, country or area, coordinates, family, species, sound... 
