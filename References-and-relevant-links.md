@@ -24,6 +24,8 @@ The physical features are based on mathematical or statistical properties of a s
 
 **Energy** is the more straightforward value of a signal. It can be used for detecting silence, or its range. It is usually calculated over a small window of the sound, squaring the samples and doing its square root.
 
+**Spectral features**, or spectrogram is the time varying spectrum of the signal
+
 #### Perceptual features
 
 The perceptual features are those that are based on the way humans understand sound, such as pitch, timbre, or rhythm.
