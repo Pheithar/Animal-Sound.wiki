@@ -29,3 +29,44 @@ The physical features are based on mathematical or statistical properties of a s
 #### Perceptual features
 
 The perceptual features are those that are based on the way humans understand sound, such as pitch, timbre, or rhythm.
+
+
+### Different uses of sound classification
+
+The classification of sound can be used to solve many problems, such as *pitch detection*, *automatic music transcript* or *speech or speaker recognition*. Other useful application could be *instrument detection*, *traffic estimator in a street* or *bird call classification*.
+
+### Classification System Requirements
+
+Depending on the problem, more emphasis should be made on different system requirements, but the general are:
+
+#### Features
+
+This is the typical first step in any machine learning activity. In audio datasets, there can be a lot of redundancy, so data reduction usually is very effective, using feature extraction. It's useful to get data from each audio such as its energy, spectrogram, frequency or spectral content, among others.
+
+### Clustering
+
+Basic clustering algorithms are useful to help to visualize how similar or different are the audios in a dataset. It can be a problem to solve on itself.
+
+#### Neural Networks
+
+There exists different algorithms based on neural networks that can solve the problem. The naive approach would be to set one example of each class as reference, a map the others as how close to those are.
+
+A more refined architecture would be using Hamming Networks, that learn to make stronger links between examples that are similar.
+
+#### *k*-means
+
+A simpler algorithm would be *k*-means, that for a specific *k*, it groups the data in that many clusters.
+
+### Analysis Duration
+
+Depending on the algorithm, it could use a fixed sound size, a variable one or only some frames of it. It's important to select relevant audio windows, so the algorithm can make use of the information.
+
+#### Fixed analysis duration
+
+The simpler way and more naive approach is just select a fixed size and stick to it. It may not be the best approach, but is the fastest one.
+
+More complex algorithm can be used, like Hidden Markov models or Multi-resolution Analysis.
+
+### Classification Depth
+
+Classification models usually use only a few classes, because otherwise, the model may be too big and may get confuse, so, what can we do if that happens? We can do depth classification, grouping the labels in families, and then doing a classification in between.
