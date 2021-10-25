@@ -70,3 +70,12 @@ More complex algorithm can be used, like Hidden Markov models or Multi-resolutio
 ### Classification Depth
 
 Classification models usually use only a few classes, because otherwise, the model may be too big and may get confuse, so, what can we do if that happens? We can do depth classification, grouping the labels in families, and then doing a classification in between.
+
+
+# Relevant Links
+
+## Animal Sound Dataset
+
+Where we got the dataset we are going to use to make the classification
+
+`https://www.gbif.org/dataset/b7ec1bf8-819b-11e2-bad2-00145eb45e9a`
