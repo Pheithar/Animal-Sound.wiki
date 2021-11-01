@@ -18,5 +18,5 @@ Firstly, we state the problem and the goal for the project. After that, we resea
 Using the processed data, we create the deep learning models for classification. We plan on making up to three models, one with **CNNs**, another with **RNNs**, and one that combines both in a **CRNN** model based on H. Purwins et al. review.
 
 
-Because of the big size of the dataset \cite{GBIF:2021}, first we will work with a subset of sounds, and if we achieve positive results, we will use more data. 
+Because of the big size of the dataset, first we will work with a subset of sounds, and if we achieve positive results, we will use more data. 
 
