@@ -5,7 +5,7 @@ The primary motivation of this project is to use both sound and image manipulati
 Another motivation is to create a model that provides the public and researchers with a tool for finding sounds most alike to already known sounds in nature. The model could be a helpful tool with which they can make not invasive methods of examining, classifying and identifying species.
 
 
-#Background
+# Background
 The Animal Sound Archive \cite{GBIF:2021} by the Museum für Naturkunde Berlin is one of the oldest and most extensive databases of animal sounds worldwide. Founded in 1951 by Professor Günter Tembrock, the archive has collected sounds and data about different species in the world. The collection has more than 34000 occurrences with features like scientific name, country or area, coordinates, family, species, sounds. The sounds last between 0.5 to 5 seconds. Although the data set contains a significant number of sounds, the number of sounds per label gets rapidly smaller as the fidelity of going from genus to species increases.
 
 
