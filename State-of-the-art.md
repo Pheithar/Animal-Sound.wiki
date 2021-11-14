@@ -14,7 +14,11 @@ In this approach, the hierarchical information is discarded, and a normal multi-
 
 ### Global classifiers
 
-This term reference those classifiers that use one single network to make the classification, where the hierarchical information is incorporated. There are many different ways to create these classifiers, some of those are INSERT REFERENCES. The main advantage of this method is that, as only one network is used, it can be trained with all the data, and may offer good results. The disadvantage of these methods are that they are generally complex, require fine-tuning and need to be hand tailored for each problem.
+This term reference those classifiers that use one single network to make the classification, where the hierarchical information is incorporated. There are many ways to create these classifiers, some of those are INSERT REFERENCES. The main advantage of this method is that, as only one network is used, it can be trained with all the data, and may offer good results. The disadvantage of these methods are that they are generally complex, require fine-tuning and need to be hand tailored for each problem.
+
+### Local classifiers
+
+Local classifiers use a multitude of multi-label classifiers. Depending on how the classifiers are structured and  
 
 
 
