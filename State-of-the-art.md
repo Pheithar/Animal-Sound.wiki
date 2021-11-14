@@ -18,8 +18,19 @@ This term reference those classifiers that use one single network to make the cl
 
 ### Local classifiers
 
-Local classifiers use a multitude of multi-label classifiers. Depending on how the classifiers are structured and  
+Local classifiers use a multitude of multi-label classifiers. To traverse the tree, the root classifier is called, and then, depending on the output, other results are called. Among this category, there are three different models: Local classifier per node (LCN), local classifier per parent node (LCPN) and local classifier per level (LCL).
 
+#### Local classifier per node
+
+Each node in the tree has its own classifier, even the leaves nodes.
+
+#### Local classifier per parent node
+
+Similar to the former, but in this case, the leaves do not have a classifier.
+
+#### Local classifier per level
+
+In this case, there is one classifier per level.
 
 
 
