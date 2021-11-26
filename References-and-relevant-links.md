@@ -79,3 +79,14 @@ Classification models usually use only a few classes, because otherwise, the mod
 Where we got the dataset we are going to use to make the classification
 
 `https://www.gbif.org/dataset/b7ec1bf8-819b-11e2-bad2-00145eb45e9a`
+
+
+```
+@INPROCEEDINGS{8566449, 
+    author={Şaşmaz, Emre and Tek, F. Boray},
+    booktitle={2018 3rd International Conference on Computer Science and Engineering (UBMK)},
+    title={Animal Sound Classification Using A Convolutional Neural Network},
+    year={2018},
+    pages={625-629},
+    doi={10.1109/UBMK.2018.8566449}}
+```
