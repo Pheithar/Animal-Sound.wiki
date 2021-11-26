@@ -72,6 +72,19 @@ More complex algorithm can be used, like Hidden Markov models or Multi-resolutio
 Classification models usually use only a few classes, because otherwise, the model may be too big and may get confuse, so, what can we do if that happens? We can do depth classification, grouping the labels in families, and then doing a classification in between.
 
 
+## Animal Sound Classification Using A Convolutional Neural Network
+```
+@INPROCEEDINGS{8566449, 
+    author={Şaşmaz, Emre and Tek, F. Boray},
+    booktitle={2018 3rd International Conference on Computer Science and Engineering (UBMK)},
+    title={Animal Sound Classification Using A Convolutional Neural Network},
+    year={2018},
+    pages={625-629},
+    doi={10.1109/UBMK.2018.8566449}
+}
+```
+
+
 # Relevant Links
 
 ## Animal Sound Dataset
@@ -80,13 +93,3 @@ Where we got the dataset we are going to use to make the classification
 
 `https://www.gbif.org/dataset/b7ec1bf8-819b-11e2-bad2-00145eb45e9a`
 
-
-```
-@INPROCEEDINGS{8566449, 
-    author={Şaşmaz, Emre and Tek, F. Boray},
-    booktitle={2018 3rd International Conference on Computer Science and Engineering (UBMK)},
-    title={Animal Sound Classification Using A Convolutional Neural Network},
-    year={2018},
-    pages={625-629},
-    doi={10.1109/UBMK.2018.8566449}}
-```
